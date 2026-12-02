@@ -1,6 +1,5 @@
 ## Hi there 👋 I'm Debajyoti Talukder
 
-Systems Engineer at Tata Consultancy Services | Full-Stack Developer
 
 <h2>💫 About Me: </h2>
 
